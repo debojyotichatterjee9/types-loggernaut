@@ -1,0 +1,15 @@
+{
+  "authors": "Your Name <https://github.com/your-username>",
+  "definitionFilename": "index.d.ts",
+  "libraryName": "loggernaut",
+  "libraryMajorVersion": "1",
+  "libraryMinorVersion": "0",
+  "libraryName": "loggernaut",
+  "projects": [
+    {
+      "name": "loggernaut",
+      "url": "https://github.com/your-username/loggernaut"
+    }
+  ],
+  "files": ["index.d.ts"]
+}
