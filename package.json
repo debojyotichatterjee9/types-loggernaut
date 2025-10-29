@@ -18,11 +18,19 @@
     "url": "git+https://github.com/your-username/types-loggernaut.git"
   },
   "scripts": {
-    "test": "tsc --noEmit",
-    "lint": "tsc --noEmit --strict"
+    "test:types": "ts-node --project tsconfig.test.json test/loggernaut-tests.ts",
+    "test:compile": "tsc --project tsconfig.test.json --noEmit",
+    "test:all": "npm run test:compile && npm run test:types",
+    "build": "tsc --noEmit"
   },
-  "dependencies": {
-    "@types/node": "*"
+  "peerDependencies": {
+    "loggernaut": "*"
+  },
+  "devDependencies": {
+    "loggernaut": "^1.0.0",
+    "typescript": "^4.5.0",
+    "@types/node": "*",
+    "ts-node": "^10.9.0"
   },
   "keywords": [
     "typescript",
